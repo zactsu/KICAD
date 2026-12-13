@@ -1,0 +1,36 @@
+Designator,Nilai,Nomor Part,Manufacturer,Footprint,Jumlah
+C1,330n,CL21B334KBFNNNE,Samsung Electro-Mechanics,Capacitor_SMD:C_0805_2012Metric,1
+"C2, C3, C4",10u,CL21A106KAYNNNE,Samsung Electro-Mechanics,Capacitor_SMD:C_0805_2012Metric,3
+"C5, C15, C16, C17, C18, C19, C20",100n,CL21B104KBCNNNC,Samsung Electro-Mechanics,Capacitor_SMD:C_0805_2012Metric,7
+"C6, C8, C9, C10, C11",1n,CL21C102JBCNNNC,Samsung Electro-Mechanics,Capacitor_SMD:C_0805_2012Metric,5
+"C7, C12, C13",10n,CL21B103KBANNNC,Samsung Electro-Mechanics,Capacitor_SMD:C_0805_2012Metric,3
+C14,100n 1% C0G,C1206C104F3GACTU,KEMET,Capacitor_SMD:C_1206_3216Metric,1
+"D1, D2, D3, D4, D5",1N4148,1N4148,Vishay,Diode_THT:D_DO-35_SOD27_P7.62mm_Horizontal,5
+J1,Jack DC 12 V,PJ-002A,Same Sky (CUI Devices),Connector_BarrelJack:BarrelJack_Horizontal,1
+J2,TX 40 kHz,400ST160,Pro-Wave,Kelompok8:Transducer_40kHz_D16mm_P10mm,1
+J3,RX 40 kHz,400SR160,Pro-Wave,Kelompok8:Transducer_40kHz_D16mm_P10mm,1
+J4,Output,61300511121,Wurth Elektronik,Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical,1
+"Q1, Q3, Q5",2N3904,2N3904BU,onsemi,Package_TO_SOT_THT:TO-92_Inline_Wide,3
+"Q2, Q4",2N3906,2N3906BU,onsemi,Package_TO_SOT_THT:TO-92_Inline_Wide,2
+R1,200,RC0805FR-07200RL,Yageo,Resistor_SMD:R_0805_2012Metric,1
+R2,1.24k,RC0805FR-071K24L,Yageo,Resistor_SMD:R_0805_2012Metric,1
+"R3, R4, R10, R12, R13, R14, R17, R25, R30, R33",10k,RC0805FR-0710KL,Yageo,Resistor_SMD:R_0805_2012Metric,10
+R5,2k,RC0805FR-072KL,Yageo,Resistor_SMD:R_0805_2012Metric,1
+R6,150k,RC0805FR-07150KL,Yageo,Resistor_SMD:R_0805_2012Metric,1
+"R7, R8, R15, R29, R31",100k,RC0805FR-07100KL,Yageo,Resistor_SMD:R_0805_2012Metric,5
+R9,9.1k,RC0805FR-079K1L,Yageo,Resistor_SMD:R_0805_2012Metric,1
+R11,8.66k,RC0805FR-078K66L,Yageo,Resistor_SMD:R_0805_2012Metric,1
+R16,300k,RC0805FR-07300KL,Yageo,Resistor_SMD:R_0805_2012Metric,1
+"R18, R21",1.87k,RC0805FR-071K87L,Yageo,Resistor_SMD:R_0805_2012Metric,2
+"R19, R22",634,RC0805FR-07634RL,Yageo,Resistor_SMD:R_0805_2012Metric,2
+"R20, R23",30.1k,RC0805FR-0730K1L,Yageo,Resistor_SMD:R_0805_2012Metric,2
+R24,47k,RC0805FR-0747KL,Yageo,Resistor_SMD:R_0805_2012Metric,1
+R26,11.5k,RC0805FR-0711K5L,Yageo,Resistor_SMD:R_0805_2012Metric,1
+R27,1Meg,RC0805FR-071ML,Yageo,Resistor_SMD:R_0805_2012Metric,1
+R28,4.7k,RC0805FR-074K7L,Yageo,Resistor_SMD:R_0805_2012Metric,1
+R32,33k,RC0805FR-0733KL,Yageo,Resistor_SMD:R_0805_2012Metric,1
+R34,39k,RC0805FR-0739KL,Yageo,Resistor_SMD:R_0805_2012Metric,1
+RV1,2k (set 800),3296W-1-202LF,Bourns,Potentiometer_THT:Potentiometer_Bourns_3296W_Vertical,1
+U1,LM317,LM317T/NOPB,Texas Instruments,Package_TO_SOT_THT:TO-220-3_Vertical,1
+"U2, U3, U4, U5, U6",TL072,TL072CDR,Texas Instruments,Kelompok8:SOIC-8_TI_D0008A,5
+U7,CD4066B,CD4066BM96,Texas Instruments,Kelompok8:SOIC-14_TI_D0014A,1

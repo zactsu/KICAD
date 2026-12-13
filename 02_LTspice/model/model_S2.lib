@@ -1,0 +1,5 @@
+* model_S2.lib - model pendekatan Tim 08 (S2), sesuai panduan proyek
+* Saklar analog CD4066: elemen S, Ron 200 ohm
+.model SW4066 SW(Ron=200 Roff=100Meg Vt=4.5 Vh=0.5)
+* Model lain bawaan LTspice: LT317A, UniversalOpamp2 (GBW 3 MHz, SR 13 V/us = TL072), 2N3904, 2N3906, 1N4148
+* Transducer 40 kHz (BVD): C0 2n || (Rm 500 + Lm 0.79 + Cm 20p), digambar langsung di skematik

@@ -1,0 +1,48 @@
+# ==========================================================
+# KiCad 8 / 9 / 10 - Local, Cache, Backup & Temporary Files
+# ==========================================================
+
+# Pengaturan tampilan lokal KiCad (spesifik per komputer)
+*.kicad_prl
+
+# Cache library KiCad
+fp-info-cache
+sym-info-cache
+
+# Folder backup otomatis & autosave KiCad
+*-backups/
+#auto_saved_files#/
+_autosave-*
+*-save.pro
+*-save.kicad_pcb
+*.bak
+*.bck
+*.kicad_pcb-bak
+*.kicad_sch-bak
+*.sch-bak
+
+# File lock saat proyek sedang dibuka di KiCad
+*.lck
+~*.lck
+
+# File ekspor sementara (netlist, autorouter, report ERC/DRC, output run LTspice)
+# Catatan: beri tanda '#' di depan *.rpt jika ingin tetap meng-upload erc.rpt & drc.rpt
+*.net
+*.rpt
+*.dsn
+*.ses
+*.raw
+*.op.raw
+*.log
+*.fft
+*.db
+
+# ==========================================================
+# Editor & OS Temporary Files
+# ==========================================================
+.history/
+.vscode/
+.idea/
+Thumbs.db
+Desktop.ini
+.DS_Store
